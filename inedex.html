@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+            <div class="container">
+        <div class="navbar">
+            <img class="img1" src="./logo.png" alt="">
+            <nav>
+                <ul>
+                    <li><a href="#sd">Profesional shifokorlar</a></li>
+                    <li><a href="#qabul_bulimi">Qabul bo'limi</a></li>
+                    <li><a href="#lis">Shifokor turlari</a></li>
+
+                </ul>
+            </nav>
+            <div>
+                 <select>
+                    <option value="UZB">UZB</option>
+                    <option value="ENG">ENG</option>
+                    <option value="RUS">RUS</option>
+                </select>   
+            </div>
+        </div>
+            </div>
+
+            
+    </header>
+    <main>
+        <section class="sec1">
+            <video autoplay muted loop id="bg-video">
+  <source src="./vecteezy_an-electrocardiogram-heart-monitor-pulses-on-a-blue-grid_1622996.mp4" type="video/mp4">
+</video>
+
+<style>
+  #bg-video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    object-fit: cover;
+  }
+</style>
+            <div class="container">
+                <div class="bigdiv">
+                    <div class="texts">
+                        <h1>Salom</h1>
+                        <p> Siz O'zbekistondagi onlayn <span> shifoxona  saytidasiz</span> bu yerdan  turib siz  do'xtir qabuliga yozilishigniz mumkun </p>
+                    </div>
+                    <div class="glow-slider">
+                     <img id="gimg" src="./Screenshot 2025-11-24 at 21.30.06.png">
+                    </div>
+          
+                </div>
+
+            </div>
+        </section>
+        <section id="sd">
+            <div class="container">
+                <h1>Mashhur Tibbiyot Shaxslari</h1>
+<div class="divbig">
+
+<div class="card">
+    <img class="img4" src="./image copy 4.png" alt="Abu Ali Ibn Sino">
+    <div class="card-content">
+        <h2>Abu Ali Ibn Sino (Avicenna)</h2>
+        <p>980–1037, Buxoro yaqinida tug‘ilgan. Tibbiyotchi, faylasuf, olim. “Tibbiyot kitobi” (Al-Qonun fi-t-Tibb) asari bilan mashhur.</p>
+    </div>
+</div>
+
+<div class="card">
+    <img class="img3" src="./image copy 5.png" alt="Al-Rozi">
+    <div class="card-content">
+        <h2>Al-Rozi (Rhazes)</h2>
+        <p>865–925, Forsiya. Tibbiyotchi, kimyogar, faylasuf. “Al-Hawi” tibbiyot ensiklopediyasi bilan tanilgan va laboratoriya diagnostikasi rivojiga hissa qo‘shgan.</p>
+    </div>
+</div>
+
+<div class="card">
+    <img class="img5" src="./image copy 6.png" alt="Al-Zahrawi">
+    <div class="card-content">
+        <h2>Al-Zahrawi (Abulcasis)</h2>
+        <p>936–1013, Andalusiya (Ispaniya). Jarroh va tibbiyotchi. “Al-Tasrif” asari bilan mashhur, jarrohlik san’atini rivojlantirgan.</p>
+    </div>
+</div>
+</div>
+
+         </div>
+         <section>
+            <div class="container">
+               <div class="slider-section">
+                 <div class="slider">
+    <img id="slide" src="./image copy 7.png" alt="">
+</div>
+<script>
+        let images = ["./image copy 7.png", "./image copy 8.png", "./image copy 9.png"]; // Rasmlar nomi
+    let i = 0;
+
+    setInterval(() => {
+        i = (i + 1) % images.length;
+        document.getElementById("slide").src = images[i];
+    }, 3000); // 3000ms = 3 sekund
+</script>
+
+
+
+               </div>
+            </div>
+         </section>
+        </section>
+        <section id="lis" >
+            <div class="container">
+                <div class="more_lis">
+                    <h1>Bizning xizmatlar</h1>
+                    <ul>
+                        <div>
+                            <li>Terapevt (Internist)</li>
+                        <li>Xirurg</li>
+                        <li>Pediatr</li>
+                        <li>Ginekolog</li>
+                         <li>Paramedik</li>
+                        <li>Oftalmolog</li>
+                        
+                        </div>
+                        <div>
+                           <li>Stomatolog (Dentist)</li>
+                        <li>Dermatolog</li>
+                        <li>Kardiolog</li>
+                        <li>Nevrolog</li>
+                        <li>Psixiatr</li>
+                        </div>
+                   <div>
+                        <li>Endokrinolog</li>
+                        <li>Onkolog</li>
+                        <li>Reanimatolog</li>
+                        <li>Anesteziolog</li>
+                         <li>Dietolog (Nutritionist)</li>
+                        <li>Radiolog</li>
+                   </div>
+                     <div>
+                           <li>Urolog</li>
+                        <li>Hamshira (Nurse)</li>
+                        <li>Labotatoriya tibbiy texnik</li>
+                        <li>Fizioterapevt</li>
+                        <li>Nutq terapevti</li>
+                           
+                     </div>
+                    
+                      <div>
+                         
+                        <li>Laboratoriya diagnostikasi mutaxassisi</li>
+                        <li>Farmatsevt (Aptekachi)</li>
+                       <li>Anesteziolog-assistent</li>
+                          <li>Otorinolariningolog (ENT)</li>
+                        <li>Oftalmolog texnik / optometrist</li>
+                        
+                      </div>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="qabul_bulimi">
+            <div class="container">
+                <h1>Biz bilan bog'laning</h1>
+                <form action="">
+              <div class="input-divs">
+                   <div class="divbigs">
+                       <div class="name-div">
+                       
+                        <input type="text" id="name" name="name" placeholder="Ismingiz" required>
+                    </div>
+                     <div class="surname-div">
+                    
+                        <input type="name" id="surname" name="surname" placeholder="Familyangiz" required>
+                    </div>
+                   </div>
+                    <div class="divbigs">
+                         <div class="age-div">
+                  
+                        <input type="number" id="number" name="age" placeholder="Yoshingiz" required>
+                    </div>
+                    <div class="email-div">
+                  
+                        <input type="email" id="email" name="email" placeholder="Email manzilingiz" required>
+                    </div>
+                    </div>
+              </div>
+                    <div class="message-div">
+                       
+                        <textarea id="message" name="message" rows="4" placeholder="Xabaringizni yozing" required></textarea>
+                    </div>
+                    <button type="submit">Yuborish</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>© 2025 Barcha huquqlar himoyalangan</p>
+            
+        </div>
+    </footer>
+</body>
+</html>
